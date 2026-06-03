@@ -1,0 +1,28 @@
+{
+  "name": "admin-backend-with-users",
+  "version": "1.0.0",
+  "description": "管理后台模板 - 管理员 + 用户增删改查",
+  "main": "src/app.js",
+  "scripts": {
+    "start": "node src/app.js",
+    "dev": "nodemon src/app.js",
+    "init-admin": "node src/scripts/initAdmin.js",
+    "seed-users": "node src/scripts/seedUsers.js",
+    "build": "cd fed && npm install && npm run build",
+    "deploy": "npm run build && npm start"
+  },
+  "dependencies": {
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express": "^4.18.2",
+    "express-rate-limit": "^7.1.5",
+    "helmet": "^7.1.0",
+    "joi": "^17.11.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^7.6.3"
+  },
+  "devDependencies": {
+    "nodemon": "^3.0.1"
+  }
+}
